@@ -1,0 +1,1001 @@
+stage_name,speed_rpm,temperature_c,cutting_depth_mm,coolant_flow_lpm,defect_present,defect_type
+Turning,2061.44,116.06,2.982,49.93,1,Scratch
+Grinding,2039.94,124.29,1.902,32.86,0,No defect
+Heat Treatment,556.41,830.5,0.469,0.01,0,No defect
+Polishing,2920.21,76.7,0.12,16.04,0,No defect
+Turning,2119.68,43.73,3.9,31.64,1,Diameter out of tolerance
+Grinding,2279.22,131.99,3.299,27.55,0,No defect
+Heat Treatment,670.52,666.26,0.474,9.66,0,No defect
+Polishing,2200.61,45.86,2.084,34.81,1,Rough surface
+Turning,3116.35,53.87,1.686,29.11,0,No defect
+Grinding,2820.37,89.11,3.166,26.72,0,No defect
+Heat Treatment,949.75,748.79,0.463,7.27,0,No defect
+Polishing,2812.02,71.25,2.887,53.0,0,No defect
+Turning,2441.29,86.94,3.868,50.35,0,No defect
+Grinding,2511.06,83.14,0.184,48.29,0,No defect
+Heat Treatment,793.49,653.52,0.099,7.11,0,No defect
+Polishing,2893.71,95.58,1.988,56.17,0,No defect
+Turning,2233.74,47.63,1.609,53.44,0,No defect
+Grinding,3219.11,98.46,3.131,46.06,0,No defect
+Heat Treatment,1348.91,830.43,0.118,2.56,1,Pitting
+Polishing,2483.34,41.53,0.413,16.41,0,No defect
+Turning,1923.02,80.69,3.649,32.46,0,No defect
+Grinding,3613.32,92.03,0.516,40.94,1,Surface crack
+Heat Treatment,1124.35,723.91,0.053,4.57,0,No defect
+Polishing,2457.97,93.0,1.041,20.49,0,No defect
+Turning,3285.71,61.77,2.661,20.03,0,No defect
+Grinding,2531.48,83.05,2.984,51.67,0,No defect
+Heat Treatment,769.41,711.03,0.084,2.19,0,No defect
+Polishing,2428.82,43.89,0.836,26.11,0,No defect
+Turning,2838.22,51.85,3.991,33.34,0,No defect
+Grinding,2786.49,64.63,1.963,59.89,0,No defect
+Heat Treatment,1030.93,761.95,0.276,5.93,1,Scratch
+Polishing,2056.97,88.19,1.464,59.25,0,No defect
+Turning,3077.79,103.87,0.773,45.41,0,No defect
+Grinding,3860.06,105.63,1.289,64.11,0,No defect
+Heat Treatment,848.67,674.04,0.47,3.98,0,No defect
+Polishing,3426.73,80.54,2.232,24.41,0,No defect
+Turning,2800.3,58.28,0.865,69.11,0,No defect
+Grinding,2425.99,199.48,5.313,55.71,0,No defect
+Heat Treatment,688.71,719.72,0.35,8.47,0,No defect
+Polishing,2430.37,93.27,2.568,57.1,0,No defect
+Turning,2738.67,86.45,1.615,67.01,0,No defect
+Grinding,2481.41,102.75,2.722,49.66,0,No defect
+Heat Treatment,675.93,654.52,0.247,1.79,0,No defect
+Polishing,3211.59,83.26,0.993,39.41,0,No defect
+Turning,2663.57,60.04,2.442,68.94,0,No defect
+Grinding,3974.64,120.82,1.99,60.48,0,No defect
+Heat Treatment,1364.17,707.55,0.25,5.72,0,No defect
+Polishing,1600.29,99.67,1.463,27.58,0,No defect
+Turning,2919.75,116.25,1.457,47.64,0,No defect
+Grinding,4152.8,70.55,1.751,35.5,0,No defect
+Heat Treatment,985.28,743.17,0.197,8.44,0,No defect
+Polishing,1661.96,52.54,2.046,31.14,0,No defect
+Turning,1879.17,65.8,3.425,26.83,0,No defect
+Grinding,3126.77,101.51,2.367,39.09,0,No defect
+Heat Treatment,581.59,651.3,0.314,1.94,1,Diameter out of tolerance
+Polishing,3330.32,93.4,1.08,31.9,1,Pitting
+Turning,2745.66,66.25,0.789,69.09,0,No defect
+Grinding,3864.97,95.04,0.31,41.68,0,No defect
+Heat Treatment,826.65,856.97,0.136,9.65,0,No defect
+Polishing,3436.65,51.66,1.293,46.48,1,Rough surface
+Turning,3429.93,97.17,0.356,39.94,0,No defect
+Grinding,3585.7,95.12,1.095,29.45,0,No defect
+Heat Treatment,1188.5,664.55,0.458,4.42,0,No defect
+Polishing,1715.91,50.97,2.81,43.72,0,No defect
+Turning,2711.36,74.85,2.974,22.39,0,No defect
+Grinding,2180.75,76.82,1.946,30.05,1,Diameter out of tolerance
+Heat Treatment,1355.46,825.91,0.237,0.98,0,No defect
+Polishing,2588.99,50.39,1.358,32.93,0,No defect
+Turning,2660.72,43.62,1.624,51.29,0,No defect
+Grinding,3855.58,152.22,0.98,28.88,0,No defect
+Heat Treatment,526.51,796.44,0.47,5.75,0,No defect
+Polishing,2979.56,67.5,1.682,57.37,0,No defect
+Turning,3410.74,112.43,0.944,23.47,1,Surface crack
+Grinding,1893.51,146.56,1.917,61.06,0,No defect
+Heat Treatment,1181.61,735.16,0.13,4.96,0,No defect
+Polishing,2301.17,96.2,0.214,33.81,0,No defect
+Turning,2460.34,73.88,2.36,48.8,0,No defect
+Grinding,2106.46,95.0,3.235,72.69,0,No defect
+Heat Treatment,738.6,819.96,0.37,2.38,0,No defect
+Polishing,2728.95,69.79,1.23,28.39,1,Misalignment
+Turning,1224.93,112.43,0.547,35.97,0,No defect
+Grinding,4081.46,140.28,3.512,49.66,0,No defect
+Heat Treatment,828.66,818.13,0.376,7.92,0,No defect
+Polishing,1709.77,69.67,0.267,39.73,0,No defect
+Turning,3241.72,68.07,0.645,27.15,0,No defect
+Grinding,3283.72,74.16,0.554,63.55,1,Surface crack
+Heat Treatment,1391.9,686.65,0.257,2.33,0,No defect
+Polishing,3485.22,92.82,0.786,55.85,0,No defect
+Turning,2005.5,96.65,2.03,38.9,0,No defect
+Grinding,2396.94,106.24,2.446,38.95,0,No defect
+Heat Treatment,1071.47,835.24,0.384,8.23,0,No defect
+Polishing,3066.39,54.25,1.261,36.5,1,Burn marks
+Turning,1714.27,117.06,0.246,68.49,1,Rough surface
+Grinding,1904.16,189.45,5.063,38.91,0,No defect
+Heat Treatment,575.43,691.55,0.108,2.94,0,No defect
+Polishing,3102.93,63.05,2.238,56.19,0,No defect
+Turning,1333.09,71.56,0.606,36.78,1,Misalignment
+Grinding,2912.88,109.47,3.252,29.28,0,No defect
+Heat Treatment,1486.21,824.54,0.268,3.1,0,No defect
+Polishing,3074.88,49.76,2.742,52.01,0,No defect
+Turning,2869.15,89.07,1.789,66.64,0,No defect
+Grinding,1908.52,63.69,2.133,69.58,0,No defect
+Heat Treatment,650.42,798.53,0.19,9.7,0,No defect
+Polishing,3428.16,68.12,1.303,27.3,1,Diameter out of tolerance
+Turning,2790.94,82.75,3.05,65.66,0,No defect
+Grinding,3542.69,165.99,2.14,38.26,0,No defect
+Heat Treatment,751.44,718.68,0.104,8.78,0,No defect
+Polishing,1607.86,56.12,0.164,37.42,0,No defect
+Turning,3112.15,64.62,3.302,68.4,1,Scratch
+Grinding,2768.36,78.76,0.255,66.53,0,No defect
+Heat Treatment,1204.08,703.24,0.068,0.15,0,No defect
+Polishing,2856.81,63.53,1.369,55.69,0,No defect
+Turning,2382.18,102.69,1.707,51.1,0,No defect
+Grinding,4078.85,80.59,5.104,52.07,0,No defect
+Heat Treatment,959.14,895.01,0.246,3.29,0,No defect
+Polishing,2052.33,44.55,0.474,20.76,1,Diameter out of tolerance
+Turning,2804.64,54.41,2.847,40.58,0,No defect
+Grinding,3036.57,196.24,3.35,37.31,0,No defect
+Heat Treatment,845.08,736.9,0.016,5.49,0,No defect
+Polishing,2318.78,93.65,0.473,29.85,0,No defect
+Turning,1412.27,78.49,2.814,45.58,1,Rough surface
+Grinding,1806.23,181.56,0.556,57.85,0,No defect
+Heat Treatment,1036.59,881.01,0.118,7.6,0,No defect
+Polishing,3157.19,43.74,0.528,20.99,0,No defect
+Turning,3142.21,99.97,0.316,63.36,0,No defect
+Grinding,2753.19,74.68,4.082,35.03,0,No defect
+Heat Treatment,1340.71,672.3,0.268,2.33,0,No defect
+Polishing,2590.13,61.31,1.982,36.58,0,No defect
+Turning,2894.69,84.62,2.429,48.22,0,No defect
+Grinding,2609.87,185.95,3.381,38.44,0,No defect
+Heat Treatment,830.35,883.42,0.004,2.25,0,No defect
+Polishing,2621.96,91.05,0.355,51.26,1,Burn marks
+Turning,1384.54,81.96,1.76,69.12,1,Surface crack
+Grinding,3182.4,188.44,0.129,78.63,0,No defect
+Heat Treatment,1222.9,855.22,0.359,5.35,0,No defect
+Polishing,3428.74,52.3,2.907,46.99,0,No defect
+Turning,2893.37,82.39,2.887,58.39,1,Diameter out of tolerance
+Grinding,2170.47,127.36,2.976,27.85,0,No defect
+Heat Treatment,634.41,665.84,0.495,3.22,0,No defect
+Polishing,2085.67,80.89,2.305,41.8,0,No defect
+Turning,2147.23,67.91,3.732,61.53,0,No defect
+Grinding,2098.31,162.32,5.167,34.97,1,Diameter out of tolerance
+Heat Treatment,548.09,845.38,0.414,7.51,0,No defect
+Polishing,3397.81,51.18,0.784,43.52,0,No defect
+Turning,1927.25,87.06,2.795,42.6,0,No defect
+Grinding,3959.2,147.37,3.015,49.13,0,No defect
+Heat Treatment,855.36,747.87,0.266,0.67,0,No defect
+Polishing,2748.55,65.89,1.065,47.87,0,No defect
+Turning,1583.48,110.29,2.083,57.07,0,No defect
+Grinding,4194.46,165.34,3.918,67.82,1,Misalignment
+Heat Treatment,1069.89,840.61,0.438,3.42,0,No defect
+Polishing,1754.45,90.79,0.47,32.88,0,No defect
+Turning,1544.81,58.34,2.945,56.0,0,No defect
+Grinding,3465.48,135.98,1.46,44.01,0,No defect
+Heat Treatment,1408.45,795.85,0.2,4.62,0,No defect
+Polishing,1852.71,75.17,1.567,42.52,1,Misalignment
+Turning,2563.81,48.18,3.691,59.5,1,Pitting
+Grinding,2166.09,140.68,3.376,48.33,0,No defect
+Heat Treatment,1434.37,881.39,0.225,1.13,0,No defect
+Polishing,3429.47,47.48,2.77,54.15,0,No defect
+Turning,2559.93,71.92,0.408,36.76,0,No defect
+Grinding,1811.12,106.69,2.25,54.56,0,No defect
+Heat Treatment,846.35,736.74,0.369,4.52,0,No defect
+Polishing,2540.61,48.45,0.612,37.43,0,No defect
+Turning,3304.15,68.99,2.406,51.61,1,Rough surface
+Grinding,3036.42,196.58,2.579,55.65,0,No defect
+Heat Treatment,1035.07,696.12,0.15,3.1,0,No defect
+Polishing,2481.61,87.99,1.113,36.07,0,No defect
+Turning,2068.77,106.93,2.432,34.7,0,No defect
+Grinding,3066.35,134.82,2.698,52.34,0,No defect
+Heat Treatment,602.98,733.59,0.038,7.53,0,No defect
+Polishing,3564.09,71.59,2.422,59.05,0,No defect
+Turning,3194.09,72.64,2.297,32.69,0,No defect
+Grinding,3013.22,143.31,1.932,56.32,0,No defect
+Heat Treatment,1056.72,830.2,0.403,9.89,0,No defect
+Polishing,3355.76,97.76,2.839,21.35,0,No defect
+Turning,1945.18,46.95,2.606,56.8,0,No defect
+Grinding,2094.66,182.7,3.572,63.72,0,No defect
+Heat Treatment,1124.76,733.97,0.413,3.63,1,Misalignment
+Polishing,2935.54,64.56,1.701,34.63,0,No defect
+Turning,3381.44,101.09,0.732,63.42,0,No defect
+Grinding,3946.93,171.98,2.396,26.24,0,No defect
+Heat Treatment,1041.63,808.37,0.129,1.39,0,No defect
+Polishing,3764.13,71.54,0.598,27.25,1,Surface crack
+Turning,2418.22,105.2,2.093,23.36,0,No defect
+Grinding,2993.92,160.83,0.676,32.7,0,No defect
+Heat Treatment,766.5,833.05,0.125,6.33,0,No defect
+Polishing,2818.58,90.29,1.273,49.69,0,No defect
+Turning,2013.9,116.69,0.901,24.52,0,No defect
+Grinding,1963.8,177.19,2.461,75.35,0,No defect
+Heat Treatment,1110.4,887.33,0.198,9.54,1,Burn marks
+Polishing,2120.8,72.39,0.57,52.87,0,No defect
+Turning,3397.04,52.37,2.569,43.71,0,No defect
+Grinding,2643.7,117.79,3.907,57.91,0,No defect
+Heat Treatment,575.93,669.44,0.001,9.68,1,Misalignment
+Polishing,2330.24,45.49,2.76,21.16,0,No defect
+Turning,2225.81,54.81,2.259,63.65,0,No defect
+Grinding,3735.75,152.23,3.838,71.71,0,No defect
+Heat Treatment,989.42,705.3,0.494,9.44,1,Surface crack
+Polishing,2853.01,99.96,1.712,36.29,0,No defect
+Turning,1477.2,98.48,0.932,25.76,0,No defect
+Grinding,3708.82,164.31,0.396,50.03,0,No defect
+Heat Treatment,1144.55,812.54,0.182,5.61,0,No defect
+Polishing,3535.5,71.82,1.379,33.2,0,No defect
+Turning,3049.15,83.07,2.714,56.89,0,No defect
+Grinding,2824.36,182.73,2.355,50.41,0,No defect
+Heat Treatment,500.24,696.37,0.192,9.33,1,Diameter out of tolerance
+Polishing,2306.64,86.03,1.266,36.59,0,No defect
+Turning,3209.46,118.73,3.119,40.89,0,No defect
+Grinding,3570.2,93.43,0.697,44.5,0,No defect
+Heat Treatment,796.31,708.4,0.021,0.18,0,No defect
+Polishing,2483.88,63.06,2.071,24.82,0,No defect
+Turning,3008.59,47.15,1.787,63.96,0,No defect
+Grinding,2921.76,145.88,1.002,79.51,0,No defect
+Heat Treatment,1442.73,812.41,0.304,5.13,0,No defect
+Polishing,1906.01,53.23,0.641,50.08,0,No defect
+Turning,1333.04,117.53,3.558,66.39,0,No defect
+Grinding,2217.35,115.47,4.194,63.28,1,Scratch
+Heat Treatment,724.44,705.95,0.268,5.93,0,No defect
+Polishing,1710.42,92.65,0.87,20.83,0,No defect
+Turning,3398.0,108.97,3.276,52.76,0,No defect
+Grinding,2008.77,117.18,2.113,39.29,0,No defect
+Heat Treatment,995.88,670.26,0.11,6.83,1,Burn marks
+Polishing,1641.49,92.97,1.597,55.79,0,No defect
+Turning,2722.86,83.5,3.485,56.7,0,No defect
+Grinding,3883.59,94.34,0.95,33.82,0,No defect
+Heat Treatment,738.69,882.52,0.053,6.99,0,No defect
+Polishing,3527.77,97.68,1.45,54.56,1,Scratch
+Turning,1725.84,112.7,0.204,47.81,0,No defect
+Grinding,2420.85,87.04,0.554,42.95,0,No defect
+Heat Treatment,615.84,744.17,0.005,8.19,1,Scratch
+Polishing,3250.36,72.48,2.893,30.38,0,No defect
+Turning,3343.66,48.2,3.761,54.39,1,Scratch
+Grinding,2199.31,167.94,3.926,51.05,1,Scratch
+Heat Treatment,1352.41,897.54,0.338,4.46,0,No defect
+Polishing,2867.11,63.02,0.29,51.97,0,No defect
+Turning,3083.21,60.2,0.204,27.95,0,No defect
+Grinding,4066.33,74.31,4.713,53.99,0,No defect
+Heat Treatment,798.37,859.99,0.386,2.3,1,Scratch
+Polishing,3686.99,49.06,1.354,57.46,0,No defect
+Turning,2668.61,71.81,1.242,69.2,0,No defect
+Grinding,3945.84,92.19,1.251,26.71,0,No defect
+Heat Treatment,868.53,866.09,0.237,9.68,0,No defect
+Polishing,3497.83,86.6,2.336,53.02,0,No defect
+Turning,2640.31,50.5,0.324,66.04,0,No defect
+Grinding,3711.69,127.41,0.733,31.89,0,No defect
+Heat Treatment,930.31,700.13,0.246,0.64,0,No defect
+Polishing,2118.68,87.85,1.0,35.48,1,Surface crack
+Turning,2765.05,71.64,3.904,56.09,0,No defect
+Grinding,3616.94,193.37,5.002,64.84,0,No defect
+Heat Treatment,645.92,675.7,0.285,0.18,0,No defect
+Polishing,1983.8,60.76,2.35,57.36,1,Burn marks
+Turning,1402.09,68.05,0.326,23.93,0,No defect
+Grinding,2118.52,139.46,3.823,69.03,0,No defect
+Heat Treatment,667.48,676.14,0.318,7.06,1,Diameter out of tolerance
+Polishing,2918.19,76.78,0.967,57.08,0,No defect
+Turning,2638.2,102.67,2.527,44.22,0,No defect
+Grinding,3127.2,143.65,4.333,51.45,1,Misalignment
+Heat Treatment,1231.59,670.41,0.03,2.47,1,Rough surface
+Polishing,2916.21,59.74,1.464,48.49,0,No defect
+Turning,2197.41,43.49,0.814,21.04,0,No defect
+Grinding,2597.56,135.95,2.764,29.48,0,No defect
+Heat Treatment,720.56,754.6,0.102,8.4,1,Rough surface
+Polishing,3172.49,84.56,1.334,30.57,0,No defect
+Turning,3471.59,43.21,3.495,48.93,0,No defect
+Grinding,3540.62,128.13,4.816,74.54,0,No defect
+Heat Treatment,776.83,798.09,0.456,2.11,0,No defect
+Polishing,2952.59,83.99,0.482,47.21,0,No defect
+Turning,1613.27,59.0,3.891,29.05,0,No defect
+Grinding,2981.47,94.61,4.802,49.49,0,No defect
+Heat Treatment,859.23,798.24,0.082,3.91,0,No defect
+Polishing,2093.71,79.4,1.043,49.81,1,Rough surface
+Turning,1745.16,58.77,3.558,42.1,0,No defect
+Grinding,2877.07,153.71,0.887,49.72,0,No defect
+Heat Treatment,1448.58,713.13,0.18,3.79,0,No defect
+Polishing,2320.48,72.01,2.367,46.74,0,No defect
+Turning,3187.7,84.65,2.252,21.71,0,No defect
+Grinding,2095.13,92.36,0.379,60.2,0,No defect
+Heat Treatment,680.01,672.14,0.052,5.85,0,No defect
+Polishing,2413.97,68.79,2.089,15.78,0,No defect
+Turning,3438.12,86.41,1.166,46.09,0,No defect
+Grinding,3077.39,77.6,0.817,32.89,0,No defect
+Heat Treatment,1232.9,690.6,0.094,7.31,1,Diameter out of tolerance
+Polishing,3496.73,50.63,2.109,52.72,0,No defect
+Turning,2771.47,79.77,2.548,63.45,0,No defect
+Grinding,1872.93,190.33,3.823,62.21,0,No defect
+Heat Treatment,1158.89,748.47,0.326,1.07,0,No defect
+Polishing,3798.65,42.89,2.934,33.31,0,No defect
+Turning,2999.49,85.36,3.006,63.93,0,No defect
+Grinding,2584.88,153.46,4.462,66.93,0,No defect
+Heat Treatment,935.58,854.46,0.06,5.44,1,Pitting
+Polishing,2949.48,76.59,1.734,32.12,0,No defect
+Turning,2571.92,83.65,1.889,20.73,0,No defect
+Grinding,2204.27,149.96,4.2,52.52,0,No defect
+Heat Treatment,1451.48,861.79,0.457,8.14,1,Rough surface
+Polishing,2417.29,74.81,1.647,42.36,0,No defect
+Turning,3069.87,97.45,3.831,20.91,0,No defect
+Grinding,1818.15,150.65,4.949,38.39,0,No defect
+Heat Treatment,560.27,883.61,0.176,1.01,0,No defect
+Polishing,2090.59,57.09,0.991,51.14,0,No defect
+Turning,1916.01,88.83,2.921,33.63,0,No defect
+Grinding,2092.53,85.36,3.778,34.98,0,No defect
+Heat Treatment,1209.05,676.72,0.284,2.57,0,No defect
+Polishing,2612.15,88.36,1.696,16.95,0,No defect
+Turning,3388.23,88.13,3.313,64.21,0,No defect
+Grinding,2308.91,145.54,2.32,71.19,0,No defect
+Heat Treatment,853.42,709.22,0.39,2.75,0,No defect
+Polishing,2474.6,80.05,0.377,43.07,0,No defect
+Turning,2549.2,53.44,3.0,63.14,0,No defect
+Grinding,2029.71,63.31,3.567,58.39,0,No defect
+Heat Treatment,731.95,747.73,0.297,4.97,0,No defect
+Polishing,1813.81,81.71,1.273,34.27,0,No defect
+Turning,2792.6,119.3,0.688,25.21,0,No defect
+Grinding,3188.13,98.38,0.529,29.71,0,No defect
+Heat Treatment,691.87,730.84,0.113,3.55,1,Burn marks
+Polishing,3413.29,80.18,0.303,43.81,0,No defect
+Turning,2563.47,94.41,1.077,42.84,0,No defect
+Grinding,1925.61,112.99,2.06,79.75,0,No defect
+Heat Treatment,833.57,795.12,0.044,9.62,0,No defect
+Polishing,3236.13,50.23,1.287,34.02,0,No defect
+Turning,1202.84,64.07,3.929,43.74,0,No defect
+Grinding,2087.59,196.38,0.208,65.54,0,No defect
+Heat Treatment,743.66,817.89,0.046,2.57,0,No defect
+Polishing,3488.78,76.51,1.57,22.17,1,Misalignment
+Turning,1897.2,61.05,1.569,24.38,0,No defect
+Grinding,3129.13,102.77,2.244,49.6,0,No defect
+Heat Treatment,1015.68,879.85,0.248,9.92,0,No defect
+Polishing,1979.57,95.84,0.437,51.79,0,No defect
+Turning,3219.34,109.44,3.263,59.5,0,No defect
+Grinding,1994.21,116.42,1.037,63.22,0,No defect
+Heat Treatment,1475.61,810.24,0.411,1.33,0,No defect
+Polishing,3622.34,69.22,1.858,49.42,1,Scratch
+Turning,3391.43,106.02,2.732,26.09,0,No defect
+Grinding,3014.66,92.56,0.532,67.72,1,Misalignment
+Heat Treatment,811.82,776.54,0.22,1.06,0,No defect
+Polishing,1996.89,77.18,1.986,21.84,1,Scratch
+Turning,1641.1,56.94,2.041,57.71,0,No defect
+Grinding,2513.65,120.25,1.022,29.1,0,No defect
+Heat Treatment,765.39,694.44,0.346,6.18,0,No defect
+Polishing,2026.46,53.96,0.74,22.82,0,No defect
+Turning,3150.44,97.95,3.21,40.24,0,No defect
+Grinding,2650.17,133.57,2.701,34.73,0,No defect
+Heat Treatment,1463.82,712.15,0.067,4.19,0,No defect
+Polishing,2838.94,80.86,0.65,42.85,0,No defect
+Turning,3118.9,90.34,0.956,23.23,1,Burn marks
+Grinding,2063.37,136.71,2.554,71.44,1,Surface crack
+Heat Treatment,627.2,866.17,0.122,6.52,0,No defect
+Polishing,2912.39,91.57,1.238,58.03,1,Burn marks
+Turning,2714.99,115.43,3.274,23.82,0,No defect
+Grinding,4032.77,95.43,4.318,70.38,0,No defect
+Heat Treatment,886.35,762.53,0.113,8.89,0,No defect
+Polishing,3529.66,46.34,2.966,34.95,1,Burn marks
+Turning,2916.28,92.72,3.248,25.27,1,Misalignment
+Grinding,3570.02,109.46,1.701,44.23,0,No defect
+Heat Treatment,1161.37,696.3,0.087,0.98,0,No defect
+Polishing,3258.06,55.9,0.161,18.7,0,No defect
+Turning,1879.52,101.54,2.574,39.1,0,No defect
+Grinding,2091.33,146.1,4.283,60.41,0,No defect
+Heat Treatment,541.95,892.12,0.399,2.93,0,No defect
+Polishing,2884.33,74.95,2.269,51.53,0,No defect
+Turning,1494.62,67.06,3.727,31.23,0,No defect
+Grinding,2836.98,121.52,3.41,76.87,0,No defect
+Heat Treatment,621.5,699.37,0.443,6.46,0,No defect
+Polishing,3376.68,91.68,2.555,56.35,0,No defect
+Turning,2936.6,76.84,3.4,56.42,0,No defect
+Grinding,3374.79,84.84,3.043,79.16,0,No defect
+Heat Treatment,543.17,691.2,0.066,7.26,0,No defect
+Polishing,1991.08,70.35,2.538,47.98,0,No defect
+Turning,2557.8,80.67,1.331,48.25,0,No defect
+Grinding,3895.97,149.08,4.21,33.8,0,No defect
+Heat Treatment,509.33,711.67,0.363,9.92,1,Surface crack
+Polishing,3012.39,58.66,2.253,51.68,0,No defect
+Turning,2782.13,70.02,2.247,46.21,0,No defect
+Grinding,3815.91,176.58,0.16,66.23,0,No defect
+Heat Treatment,1178.38,839.07,0.421,4.7,0,No defect
+Polishing,1786.84,63.12,1.966,50.12,0,No defect
+Turning,1516.99,93.04,0.207,28.92,1,Diameter out of tolerance
+Grinding,2653.18,171.19,0.602,57.35,0,No defect
+Heat Treatment,1142.33,666.21,0.29,5.61,0,No defect
+Polishing,2888.02,80.59,2.434,27.14,0,No defect
+Turning,2345.99,46.16,0.422,36.71,0,No defect
+Grinding,3498.43,170.41,2.893,49.21,1,Pitting
+Heat Treatment,1235.51,708.96,0.186,0.63,0,No defect
+Polishing,3263.15,84.02,0.968,22.81,0,No defect
+Turning,2341.18,54.26,2.806,69.56,0,No defect
+Grinding,3575.97,193.04,1.196,56.11,0,No defect
+Heat Treatment,665.29,825.06,0.293,5.86,0,No defect
+Polishing,3638.12,86.95,0.263,53.37,0,No defect
+Turning,2066.9,76.94,2.027,41.76,0,No defect
+Grinding,3494.45,148.36,0.369,74.72,0,No defect
+Heat Treatment,1280.21,651.76,0.029,2.25,1,Burn marks
+Polishing,3228.16,79.42,2.874,18.1,1,Diameter out of tolerance
+Turning,1283.46,62.06,1.247,59.36,0,No defect
+Grinding,2690.9,120.04,4.662,39.75,1,Misalignment
+Heat Treatment,533.61,665.66,0.453,1.39,0,No defect
+Polishing,2445.52,60.84,2.71,15.98,0,No defect
+Turning,3415.81,84.81,3.76,22.61,0,No defect
+Grinding,2424.38,162.31,5.399,39.11,0,No defect
+Heat Treatment,698.1,791.33,0.232,9.72,0,No defect
+Polishing,2303.86,46.85,0.539,25.14,0,No defect
+Turning,3156.42,84.9,2.189,25.74,0,No defect
+Grinding,3534.75,69.47,3.922,54.89,1,Diameter out of tolerance
+Heat Treatment,1346.92,757.16,0.07,6.64,0,No defect
+Polishing,1724.39,91.72,1.434,48.72,0,No defect
+Turning,3010.03,48.95,1.553,68.9,0,No defect
+Grinding,2993.41,107.57,4.81,54.97,0,No defect
+Heat Treatment,1254.11,654.49,0.063,6.6,1,Diameter out of tolerance
+Polishing,2049.23,67.07,2.956,49.74,1,Burn marks
+Turning,1416.55,67.49,1.273,39.54,0,No defect
+Grinding,2692.64,123.24,2.246,30.14,0,No defect
+Heat Treatment,695.61,696.68,0.047,3.57,0,No defect
+Polishing,2135.82,58.74,1.964,23.81,0,No defect
+Turning,2396.44,75.81,2.32,28.3,0,No defect
+Grinding,2671.44,185.61,1.012,52.89,0,No defect
+Heat Treatment,533.38,740.92,0.366,8.2,0,No defect
+Polishing,3336.76,98.07,2.585,20.29,0,No defect
+Turning,1935.23,119.07,2.044,26.12,0,No defect
+Grinding,2575.23,199.59,5.391,61.09,1,Rough surface
+Heat Treatment,1059.76,781.85,0.36,8.9,1,Rough surface
+Polishing,3738.95,60.21,0.96,56.32,1,Misalignment
+Turning,1923.01,77.69,3.322,42.96,0,No defect
+Grinding,2986.11,175.95,1.91,34.56,0,No defect
+Heat Treatment,1325.98,675.16,0.12,1.42,0,No defect
+Polishing,2535.81,84.93,1.988,42.94,0,No defect
+Turning,3135.33,77.7,3.921,51.71,1,Surface crack
+Grinding,2580.25,156.09,0.476,34.62,0,No defect
+Heat Treatment,727.18,859.26,0.14,6.43,0,No defect
+Polishing,2679.11,58.32,0.717,16.49,0,No defect
+Turning,2702.27,115.06,3.511,58.3,0,No defect
+Grinding,3395.96,96.44,4.999,61.89,0,No defect
+Heat Treatment,610.99,761.76,0.23,8.65,0,No defect
+Polishing,2374.92,98.61,0.421,34.01,1,Diameter out of tolerance
+Turning,3311.58,62.4,3.462,34.61,0,No defect
+Grinding,3609.51,172.69,0.197,77.95,0,No defect
+Heat Treatment,804.75,857.35,0.141,8.73,1,Diameter out of tolerance
+Polishing,1776.57,44.1,0.864,17.08,0,No defect
+Turning,1852.81,105.96,0.482,31.32,0,No defect
+Grinding,3237.14,69.03,4.837,73.25,0,No defect
+Heat Treatment,840.41,897.26,0.313,5.31,0,No defect
+Polishing,2156.17,65.75,0.877,50.51,0,No defect
+Turning,2715.3,60.18,1.037,44.42,0,No defect
+Grinding,3060.58,64.57,4.79,28.56,0,No defect
+Heat Treatment,525.14,823.61,0.041,9.11,0,No defect
+Polishing,1816.3,60.45,0.578,22.68,0,No defect
+Turning,2224.07,103.1,2.631,53.82,1,Misalignment
+Grinding,2722.83,128.27,3.622,77.28,0,No defect
+Heat Treatment,1243.59,776.57,0.317,0.71,0,No defect
+Polishing,2332.26,68.35,0.232,21.3,0,No defect
+Turning,3434.53,66.51,2.032,29.8,0,No defect
+Grinding,2473.64,88.98,2.889,25.3,1,Diameter out of tolerance
+Heat Treatment,1333.32,860.98,0.142,4.63,0,No defect
+Polishing,2002.57,63.81,0.229,27.5,0,No defect
+Turning,1854.49,105.46,2.22,63.99,0,No defect
+Grinding,1871.2,154.56,0.342,49.78,0,No defect
+Heat Treatment,665.2,747.47,0.365,8.82,0,No defect
+Polishing,2093.8,80.48,0.961,47.33,0,No defect
+Turning,2859.2,109.03,0.208,55.88,0,No defect
+Grinding,1897.34,182.02,1.486,61.59,0,No defect
+Heat Treatment,1162.66,673.07,0.298,5.5,0,No defect
+Polishing,2429.75,59.26,2.275,33.57,0,No defect
+Turning,2686.84,111.04,2.475,45.11,1,Burn marks
+Grinding,3270.18,182.32,4.009,31.63,0,No defect
+Heat Treatment,566.44,783.49,0.071,0.12,0,No defect
+Polishing,2178.59,69.16,1.774,16.97,1,Burn marks
+Turning,1696.92,77.33,3.304,23.37,0,No defect
+Grinding,3844.42,116.55,0.519,54.84,0,No defect
+Heat Treatment,1090.29,706.57,0.192,4.5,0,No defect
+Polishing,3246.51,45.93,2.68,15.55,0,No defect
+Turning,1263.07,71.44,2.198,45.58,1,Pitting
+Grinding,2142.23,184.61,1.968,33.5,1,Misalignment
+Heat Treatment,878.91,651.68,0.193,7.92,0,No defect
+Polishing,1732.9,90.83,1.64,52.88,0,No defect
+Turning,2487.28,48.42,0.836,68.6,0,No defect
+Grinding,4145.89,134.47,0.833,30.46,0,No defect
+Heat Treatment,1425.64,753.54,0.198,3.13,1,Rough surface
+Polishing,2165.26,94.0,0.437,58.02,0,No defect
+Turning,3243.33,88.24,3.341,69.2,0,No defect
+Grinding,4106.73,114.53,2.182,43.72,0,No defect
+Heat Treatment,654.15,788.43,0.271,7.62,0,No defect
+Polishing,2513.02,58.14,0.852,23.76,1,Diameter out of tolerance
+Turning,2757.99,58.8,3.357,47.24,1,Pitting
+Grinding,2134.07,122.17,3.482,51.89,0,No defect
+Heat Treatment,1493.85,870.08,0.312,5.69,0,No defect
+Polishing,1963.02,63.71,0.214,36.4,0,No defect
+Turning,1723.82,117.12,3.656,56.11,0,No defect
+Grinding,3887.93,78.29,4.369,31.87,0,No defect
+Heat Treatment,775.77,869.27,0.472,1.49,0,No defect
+Polishing,3756.27,69.0,2.604,41.49,0,No defect
+Turning,1857.3,56.26,3.095,39.33,0,No defect
+Grinding,2981.58,140.82,4.774,78.94,0,No defect
+Heat Treatment,1327.52,841.13,0.287,9.56,0,No defect
+Polishing,1751.31,91.24,1.374,53.11,0,No defect
+Turning,1343.65,110.68,1.904,45.52,0,No defect
+Grinding,4023.32,62.68,2.675,62.82,0,No defect
+Heat Treatment,1192.53,683.61,0.15,3.59,0,No defect
+Polishing,2141.15,52.64,2.877,15.4,0,No defect
+Turning,2756.69,106.28,1.32,20.72,0,No defect
+Grinding,3801.95,163.67,0.871,66.44,0,No defect
+Heat Treatment,1158.54,841.53,0.423,6.14,1,Burn marks
+Polishing,3163.24,56.82,2.093,16.1,0,No defect
+Turning,2463.0,90.57,2.393,54.89,1,Scratch
+Grinding,3054.18,101.94,0.515,52.53,0,No defect
+Heat Treatment,1207.09,662.56,0.036,4.03,0,No defect
+Polishing,2034.48,56.86,2.43,56.82,0,No defect
+Turning,3284.06,65.72,2.01,31.3,0,No defect
+Grinding,4149.55,144.49,2.032,60.63,1,Burn marks
+Heat Treatment,1219.79,866.73,0.227,8.21,0,No defect
+Polishing,2965.31,71.58,1.443,25.56,0,No defect
+Turning,1866.93,85.06,0.656,65.84,0,No defect
+Grinding,2763.47,82.21,4.863,70.31,0,No defect
+Heat Treatment,771.55,750.61,0.051,1.89,0,No defect
+Polishing,3144.59,75.61,2.698,41.25,0,No defect
+Turning,1982.85,115.24,0.514,66.54,0,No defect
+Grinding,2111.83,139.1,4.779,56.45,0,No defect
+Heat Treatment,1442.98,755.6,0.189,9.36,0,No defect
+Polishing,1766.85,42.54,1.737,56.86,0,No defect
+Turning,2754.45,51.13,1.166,63.78,0,No defect
+Grinding,2468.25,78.14,3.751,76.92,0,No defect
+Heat Treatment,975.41,808.58,0.5,1.05,0,No defect
+Polishing,2385.78,91.95,1.48,19.99,0,No defect
+Turning,2972.8,40.23,3.464,29.3,0,No defect
+Grinding,2797.91,160.75,2.104,72.84,0,No defect
+Heat Treatment,1147.71,849.06,0.377,0.36,0,No defect
+Polishing,3640.86,47.54,2.238,58.86,1,Misalignment
+Turning,2840.38,55.94,3.583,34.37,0,No defect
+Grinding,1939.42,75.61,2.886,39.72,0,No defect
+Heat Treatment,514.69,744.77,0.169,0.19,1,Surface crack
+Polishing,1572.27,84.17,1.058,55.77,0,No defect
+Turning,2867.17,110.21,0.358,39.88,0,No defect
+Grinding,2891.81,97.42,1.287,32.23,0,No defect
+Heat Treatment,1075.36,669.1,0.191,3.68,0,No defect
+Polishing,2501.67,59.93,1.091,48.26,0,No defect
+Turning,2676.28,85.65,2.359,53.15,0,No defect
+Grinding,3910.21,154.58,3.054,70.64,0,No defect
+Heat Treatment,791.14,701.77,0.076,8.99,0,No defect
+Polishing,3655.97,76.2,1.473,17.69,0,No defect
+Turning,2539.08,119.22,1.109,46.54,0,No defect
+Grinding,3347.02,138.58,4.295,36.27,0,No defect
+Heat Treatment,1119.73,874.02,0.424,3.15,0,No defect
+Polishing,3757.8,71.64,2.729,22.37,0,No defect
+Turning,3062.68,115.79,1.482,56.25,0,No defect
+Grinding,1945.51,156.6,3.827,76.18,0,No defect
+Heat Treatment,730.25,661.14,0.208,3.02,0,No defect
+Polishing,2314.82,96.94,2.891,42.94,0,No defect
+Turning,2949.96,83.75,0.885,42.93,0,No defect
+Grinding,3873.51,127.39,4.947,62.09,1,Scratch
+Heat Treatment,1293.14,863.45,0.121,9.61,0,No defect
+Polishing,3688.29,99.69,2.164,59.15,0,No defect
+Turning,1796.95,74.96,2.456,23.65,0,No defect
+Grinding,4154.83,86.62,4.38,74.93,0,No defect
+Heat Treatment,1460.14,780.36,0.489,7.57,1,Diameter out of tolerance
+Polishing,3152.16,54.84,1.958,45.0,1,Surface crack
+Turning,2974.74,79.91,0.246,20.45,0,No defect
+Grinding,4022.87,92.01,3.526,37.21,0,No defect
+Heat Treatment,1348.04,832.22,0.048,4.29,1,Scratch
+Polishing,3557.68,40.03,2.714,21.92,0,No defect
+Turning,3396.15,79.57,2.148,44.08,0,No defect
+Grinding,2017.73,64.57,0.412,49.44,0,No defect
+Heat Treatment,1122.04,898.11,0.193,5.74,0,No defect
+Polishing,3448.72,94.13,2.644,58.85,1,Scratch
+Turning,1707.96,43.11,0.337,28.76,0,No defect
+Grinding,2477.95,193.06,3.241,49.01,0,No defect
+Heat Treatment,1016.7,839.69,0.141,3.53,0,No defect
+Polishing,3676.85,93.55,1.316,50.12,0,No defect
+Turning,2344.34,56.37,2.446,29.31,0,No defect
+Grinding,3852.07,88.99,0.484,28.8,0,No defect
+Heat Treatment,1006.92,752.35,0.405,8.36,0,No defect
+Polishing,3095.32,86.27,1.998,21.82,0,No defect
+Turning,2439.92,62.6,1.816,21.88,1,Diameter out of tolerance
+Grinding,3076.85,142.66,0.431,44.92,0,No defect
+Heat Treatment,700.56,700.89,0.005,4.37,0,No defect
+Polishing,1619.37,51.47,0.999,47.93,0,No defect
+Turning,2156.67,100.73,2.517,64.8,0,No defect
+Grinding,2406.75,98.0,0.777,43.53,0,No defect
+Heat Treatment,905.75,705.12,0.381,5.42,1,Scratch
+Polishing,2453.28,85.23,0.16,27.11,0,No defect
+Turning,1818.35,90.27,2.031,38.09,0,No defect
+Grinding,3317.18,78.19,3.124,67.94,0,No defect
+Heat Treatment,672.09,893.1,0.224,1.59,0,No defect
+Polishing,1725.94,88.21,0.454,20.63,0,No defect
+Turning,1992.59,42.47,0.397,27.11,0,No defect
+Grinding,3396.35,82.03,0.742,67.06,0,No defect
+Heat Treatment,935.32,787.33,0.156,4.83,0,No defect
+Polishing,2390.65,94.39,0.147,50.2,1,Diameter out of tolerance
+Turning,2818.51,117.62,1.863,31.75,0,No defect
+Grinding,3761.11,136.5,5.322,27.84,0,No defect
+Heat Treatment,1218.45,865.66,0.09,8.0,0,No defect
+Polishing,2412.07,47.9,2.609,22.08,0,No defect
+Turning,1867.1,109.71,2.756,59.83,0,No defect
+Grinding,3299.7,140.04,4.597,74.83,1,Misalignment
+Heat Treatment,686.91,654.95,0.195,1.91,0,No defect
+Polishing,3650.49,65.83,2.646,42.25,0,No defect
+Turning,2018.47,46.71,1.467,53.88,1,Diameter out of tolerance
+Grinding,2697.41,192.22,3.565,61.93,0,No defect
+Heat Treatment,698.99,754.58,0.375,1.01,0,No defect
+Polishing,2135.53,65.92,2.943,18.04,0,No defect
+Turning,1612.54,117.65,0.631,40.18,0,No defect
+Grinding,3490.93,119.18,1.971,46.87,0,No defect
+Heat Treatment,705.33,770.76,0.134,2.87,0,No defect
+Polishing,3727.64,76.22,0.323,18.4,0,No defect
+Turning,1883.77,47.37,2.476,51.18,0,No defect
+Grinding,2441.76,62.12,5.311,38.8,0,No defect
+Heat Treatment,1206.63,802.5,0.156,2.71,0,No defect
+Polishing,3492.02,96.8,0.407,21.97,0,No defect
+Turning,2894.03,110.64,0.97,49.38,0,No defect
+Grinding,3432.27,117.14,0.183,57.06,0,No defect
+Heat Treatment,950.25,889.4,0.2,8.4,0,No defect
+Polishing,3046.66,98.62,0.395,15.37,0,No defect
+Turning,1413.04,99.87,3.675,41.7,0,No defect
+Grinding,2842.57,161.28,0.149,57.42,0,No defect
+Heat Treatment,1137.69,710.51,0.357,0.91,0,No defect
+Polishing,3518.18,84.32,0.14,26.18,0,No defect
+Turning,1822.85,59.8,0.438,42.95,0,No defect
+Grinding,3256.16,154.2,0.538,77.33,0,No defect
+Heat Treatment,1305.09,855.75,0.466,5.44,0,No defect
+Polishing,2918.6,84.57,2.24,38.47,1,Surface crack
+Turning,2183.24,56.5,3.239,36.68,0,No defect
+Grinding,3996.62,180.38,0.289,68.31,0,No defect
+Heat Treatment,1373.72,809.49,0.417,4.99,0,No defect
+Polishing,1832.09,87.04,1.316,37.5,0,No defect
+Turning,2577.34,56.09,2.443,40.38,0,No defect
+Grinding,1867.95,89.4,1.618,64.21,1,Burn marks
+Heat Treatment,760.24,689.87,0.08,0.7,0,No defect
+Polishing,3027.7,92.9,2.461,45.83,1,Rough surface
+Turning,1218.32,113.96,1.885,47.67,0,No defect
+Grinding,3582.07,70.73,4.812,70.55,0,No defect
+Heat Treatment,1309.32,846.59,0.316,3.74,0,No defect
+Polishing,2033.1,59.12,2.72,18.49,0,No defect
+Turning,2002.45,81.73,3.219,64.22,0,No defect
+Grinding,2908.42,118.03,0.172,41.28,0,No defect
+Heat Treatment,911.09,830.48,0.192,4.89,0,No defect
+Polishing,3203.44,91.78,1.642,50.52,0,No defect
+Turning,2445.15,67.62,1.774,56.62,0,No defect
+Grinding,2091.59,148.85,3.244,31.51,0,No defect
+Heat Treatment,811.0,691.73,0.122,2.68,0,No defect
+Polishing,3223.6,74.31,2.96,33.66,0,No defect
+Turning,3204.38,94.32,1.765,57.68,0,No defect
+Grinding,2586.13,136.54,3.207,26.22,0,No defect
+Heat Treatment,1196.63,773.93,0.467,4.39,0,No defect
+Polishing,2678.25,46.86,2.318,45.55,0,No defect
+Turning,3388.32,102.12,2.523,62.87,0,No defect
+Grinding,2779.49,183.99,1.298,64.31,0,No defect
+Heat Treatment,1231.32,824.32,0.376,4.65,0,No defect
+Polishing,1967.9,47.64,0.928,38.92,0,No defect
+Turning,3087.38,72.37,2.041,20.67,0,No defect
+Grinding,3354.66,62.17,1.617,36.44,1,Diameter out of tolerance
+Heat Treatment,889.4,785.44,0.484,0.67,0,No defect
+Polishing,1670.44,62.53,2.431,34.51,0,No defect
+Turning,2485.84,65.69,1.036,37.53,0,No defect
+Grinding,1964.91,111.74,2.607,64.75,0,No defect
+Heat Treatment,1208.77,652.09,0.109,6.62,0,No defect
+Polishing,1512.22,88.27,2.341,39.68,1,Burn marks
+Turning,2542.54,102.56,3.057,60.15,0,No defect
+Grinding,2136.78,153.96,3.451,65.82,1,Burn marks
+Heat Treatment,846.96,747.69,0.079,2.58,0,No defect
+Polishing,2496.28,86.46,2.572,39.37,0,No defect
+Turning,1905.88,73.2,2.909,39.31,0,No defect
+Grinding,2244.89,143.97,4.752,72.78,0,No defect
+Heat Treatment,1245.75,789.48,0.292,1.34,0,No defect
+Polishing,2536.79,97.51,1.35,39.72,0,No defect
+Turning,2664.55,99.86,1.055,46.44,0,No defect
+Grinding,2911.48,98.98,3.635,70.31,1,Rough surface
+Heat Treatment,1314.94,844.51,0.38,1.88,1,Rough surface
+Polishing,3220.03,49.04,0.73,35.88,0,No defect
+Turning,2155.05,111.08,3.332,51.5,0,No defect
+Grinding,3681.05,120.06,1.186,53.28,0,No defect
+Heat Treatment,936.42,816.69,0.047,7.48,0,No defect
+Polishing,3125.73,98.04,2.497,55.64,0,No defect
+Turning,3043.1,93.94,0.222,43.29,0,No defect
+Grinding,2529.67,104.53,5.29,74.04,0,No defect
+Heat Treatment,906.01,653.42,0.04,3.12,1,Pitting
+Polishing,3258.01,77.42,2.311,16.75,0,No defect
+Turning,2624.91,85.07,2.574,63.22,0,No defect
+Grinding,3194.28,198.7,4.186,49.33,0,No defect
+Heat Treatment,889.23,707.22,0.298,9.28,0,No defect
+Polishing,2286.38,71.66,0.714,59.8,0,No defect
+Turning,2693.87,104.35,2.917,49.66,1,Scratch
+Grinding,3798.8,110.74,4.764,31.05,0,No defect
+Heat Treatment,1131.64,663.6,0.322,9.74,1,Diameter out of tolerance
+Polishing,1859.28,78.16,1.838,23.07,0,No defect
+Turning,2246.9,93.42,3.382,28.49,1,Burn marks
+Grinding,3263.27,157.95,4.626,69.15,0,No defect
+Heat Treatment,1035.94,772.12,0.201,1.54,0,No defect
+Polishing,2137.13,95.28,1.791,41.68,0,No defect
+Turning,1319.58,42.54,1.809,24.23,0,No defect
+Grinding,3914.34,183.61,3.659,36.62,0,No defect
+Heat Treatment,1386.09,699.16,0.369,2.87,0,No defect
+Polishing,3793.65,41.8,2.702,43.02,0,No defect
+Turning,2269.52,107.79,0.437,36.76,1,Pitting
+Grinding,2750.31,153.7,4.916,41.83,0,No defect
+Heat Treatment,1289.41,754.05,0.084,4.75,1,Surface crack
+Polishing,1672.09,66.31,1.637,59.34,1,Misalignment
+Turning,1840.25,103.86,1.44,34.97,0,No defect
+Grinding,2111.23,95.9,2.019,62.07,1,Rough surface
+Heat Treatment,670.12,874.56,0.388,0.76,0,No defect
+Polishing,2124.14,45.91,2.505,46.8,0,No defect
+Turning,1558.76,78.28,3.166,35.18,0,No defect
+Grinding,1807.54,84.39,4.827,49.3,0,No defect
+Heat Treatment,895.71,828.8,0.141,3.64,0,No defect
+Polishing,2298.24,72.83,2.976,44.89,0,No defect
+Turning,1303.41,50.11,2.338,58.26,0,No defect
+Grinding,1837.98,133.19,2.643,61.08,0,No defect
+Heat Treatment,1187.04,814.52,0.059,8.0,1,Pitting
+Polishing,2544.18,85.75,0.465,23.84,0,No defect
+Turning,1603.63,85.42,2.401,44.48,0,No defect
+Grinding,2351.58,137.37,2.11,61.39,1,Diameter out of tolerance
+Heat Treatment,1354.7,691.33,0.427,4.91,0,No defect
+Polishing,3577.34,76.23,1.772,40.14,0,No defect
+Turning,3006.98,60.22,3.768,64.7,0,No defect
+Grinding,3550.71,140.25,1.923,79.37,1,Pitting
+Heat Treatment,718.21,868.52,0.125,2.63,1,Pitting
+Polishing,2880.65,43.21,1.192,25.44,0,No defect
+Turning,2474.98,55.96,1.317,31.85,0,No defect
+Grinding,4067.2,145.39,5.092,68.22,0,No defect
+Heat Treatment,506.44,843.13,0.351,6.15,0,No defect
+Polishing,2679.72,82.24,2.812,31.91,0,No defect
+Turning,2294.08,93.95,3.099,22.27,0,No defect
+Grinding,2344.18,153.8,2.629,67.55,1,Misalignment
+Heat Treatment,778.47,863.25,0.464,9.96,0,No defect
+Polishing,3233.59,52.93,1.074,35.96,0,No defect
+Turning,3304.42,55.13,3.705,54.78,0,No defect
+Grinding,2279.62,67.77,3.17,60.83,0,No defect
+Heat Treatment,1056.46,864.12,0.418,9.27,0,No defect
+Polishing,2231.51,84.97,1.35,18.94,0,No defect
+Turning,2162.74,63.4,1.462,34.69,1,Pitting
+Grinding,2437.19,145.6,3.764,42.47,0,No defect
+Heat Treatment,1447.16,871.21,0.37,2.77,0,No defect
+Polishing,3715.73,40.62,2.177,46.78,0,No defect
+Turning,3477.25,64.95,1.492,23.95,0,No defect
+Grinding,2426.52,108.07,4.607,76.45,0,No defect
+Heat Treatment,872.51,882.16,0.031,0.92,1,Misalignment
+Polishing,2127.78,60.49,1.401,56.1,0,No defect
+Turning,1211.56,44.81,3.638,52.38,0,No defect
+Grinding,2225.26,101.2,0.72,76.78,0,No defect
+Heat Treatment,962.39,866.24,0.125,7.17,0,No defect
+Polishing,2320.57,85.45,0.956,28.45,1,Diameter out of tolerance
+Turning,1638.4,54.77,1.5,41.5,0,No defect
+Grinding,2087.74,162.89,2.97,40.84,0,No defect
+Heat Treatment,799.94,799.02,0.217,1.64,1,Rough surface
+Polishing,2316.8,42.71,0.732,15.68,0,No defect
+Turning,1443.46,109.84,2.188,54.98,0,No defect
+Grinding,3145.39,191.97,0.547,38.97,0,No defect
+Heat Treatment,598.74,668.92,0.181,0.92,0,No defect
+Polishing,2020.43,93.74,2.372,46.49,0,No defect
+Turning,3185.97,57.84,3.518,59.47,0,No defect
+Grinding,3147.01,94.47,2.387,68.65,1,Surface crack
+Heat Treatment,931.23,736.88,0.025,0.53,0,No defect
+Polishing,2553.24,53.59,1.881,26.38,0,No defect
+Turning,2026.18,105.88,3.319,43.87,0,No defect
+Grinding,2670.14,172.8,1.872,36.5,1,Burn marks
+Heat Treatment,858.33,878.22,0.283,1.83,1,Pitting
+Polishing,3394.33,63.08,1.431,28.65,0,No defect
+Turning,1472.88,114.7,2.799,46.58,1,Rough surface
+Grinding,2548.33,94.97,3.632,59.06,0,No defect
+Heat Treatment,1428.1,861.22,0.112,2.39,0,No defect
+Polishing,3279.22,42.64,2.111,44.17,0,No defect
+Turning,2767.11,115.21,0.378,35.98,0,No defect
+Grinding,3958.22,194.72,2.498,66.25,0,No defect
+Heat Treatment,1037.78,719.52,0.108,2.88,0,No defect
+Polishing,1567.06,94.43,0.553,24.9,0,No defect
+Turning,2833.26,47.66,1.407,68.43,0,No defect
+Grinding,2551.32,177.11,0.371,50.55,0,No defect
+Heat Treatment,816.59,721.42,0.046,3.15,1,Rough surface
+Polishing,2485.45,83.89,2.491,21.59,0,No defect
+Turning,2442.68,107.57,1.839,38.95,0,No defect
+Grinding,2402.81,178.19,2.714,53.28,0,No defect
+Heat Treatment,1073.04,731.3,0.02,2.72,1,Burn marks
+Polishing,3102.4,59.46,0.778,24.49,0,No defect
+Turning,3086.98,75.25,0.703,39.11,0,No defect
+Grinding,2890.57,169.23,5.487,35.51,0,No defect
+Heat Treatment,930.98,726.12,0.099,0.66,0,No defect
+Polishing,2465.65,69.81,2.759,49.93,1,Pitting
+Turning,2941.75,111.84,0.52,39.66,1,Burn marks
+Grinding,1925.74,82.35,1.912,29.22,0,No defect
+Heat Treatment,1330.15,887.06,0.152,2.65,0,No defect
+Polishing,2138.75,42.16,2.788,24.62,0,No defect
+Turning,1222.28,108.64,2.978,67.34,0,No defect
+Grinding,2552.9,94.7,3.868,45.03,0,No defect
+Heat Treatment,506.26,665.47,0.268,5.66,0,No defect
+Polishing,1803.52,70.79,0.664,19.19,0,No defect
+Turning,1575.67,57.74,1.407,32.97,1,Surface crack
+Grinding,2028.87,123.01,1.922,72.89,1,Diameter out of tolerance
+Heat Treatment,1252.47,662.82,0.246,4.42,0,No defect
+Polishing,2407.52,71.8,0.568,40.74,0,No defect
+Turning,2948.37,52.31,0.767,33.41,0,No defect
+Grinding,2780.29,155.16,0.406,26.91,0,No defect
+Heat Treatment,1197.16,698.36,0.321,2.6,0,No defect
+Polishing,3560.09,57.84,0.767,33.51,0,No defect
+Turning,2746.48,106.09,2.758,61.22,0,No defect
+Grinding,2175.16,163.31,2.047,61.92,0,No defect
+Heat Treatment,581.23,898.15,0.078,9.88,0,No defect
+Polishing,3325.78,79.57,1.776,53.97,0,No defect
+Turning,2275.67,89.55,1.763,41.37,0,No defect
+Grinding,3154.16,179.08,1.188,76.39,0,No defect
+Heat Treatment,1323.27,789.05,0.39,0.16,0,No defect
+Polishing,1592.32,93.39,2.977,28.23,0,No defect
+Turning,2960.34,60.24,3.489,25.14,1,Surface crack
+Grinding,3417.21,178.56,1.851,62.21,0,No defect
+Heat Treatment,1103.15,820.63,0.288,4.29,0,No defect
+Polishing,3267.74,53.58,2.108,25.5,0,No defect
+Turning,2918.28,57.5,0.428,26.55,0,No defect
+Grinding,3838.67,66.3,4.064,43.77,0,No defect
+Heat Treatment,1428.86,732.99,0.233,0.14,1,Surface crack
+Polishing,3436.64,68.96,2.355,45.28,0,No defect
+Turning,2332.98,90.67,3.261,39.89,0,No defect
+Grinding,3220.84,83.23,0.233,44.95,0,No defect
+Heat Treatment,1339.82,681.87,0.4,8.63,1,Diameter out of tolerance
+Polishing,3143.85,57.6,1.624,46.4,0,No defect
+Turning,3022.04,94.11,2.783,67.3,0,No defect
+Grinding,1802.67,98.07,1.277,61.4,0,No defect
+Heat Treatment,1093.46,654.06,0.364,3.24,0,No defect
+Polishing,2780.13,60.56,0.49,19.25,0,No defect
+Turning,3312.31,91.98,0.593,40.1,0,No defect
+Grinding,3671.57,76.55,0.1,64.17,0,No defect
+Heat Treatment,754.48,653.22,0.27,8.51,0,No defect
+Polishing,2801.21,70.87,0.347,39.7,0,No defect
+Turning,2596.41,71.1,1.113,24.75,0,No defect
+Grinding,2031.95,84.77,5.432,49.43,0,No defect
+Heat Treatment,1373.62,898.89,0.291,8.12,0,No defect
+Polishing,2203.21,64.16,2.05,45.7,0,No defect
+Turning,1506.38,90.59,0.688,48.92,0,No defect
+Grinding,3481.47,165.49,4.813,52.5,0,No defect
+Heat Treatment,1119.17,696.66,0.013,2.85,0,No defect
+Polishing,2919.34,91.0,0.669,20.65,0,No defect
+Turning,1448.5,78.28,2.425,47.07,1,Scratch
+Grinding,3797.8,196.57,2.66,28.67,1,Surface crack
+Heat Treatment,1320.07,660.39,0.249,6.89,0,No defect
+Polishing,2207.87,76.82,2.704,51.45,0,No defect
+Turning,2879.51,69.19,2.636,43.31,0,No defect
+Grinding,3484.17,137.91,2.037,75.12,1,Burn marks
+Heat Treatment,1475.18,858.3,0.152,9.67,0,No defect
+Polishing,3640.48,80.57,0.991,31.65,0,No defect
+Turning,3017.03,65.44,2.403,37.28,0,No defect
+Grinding,2920.15,70.74,0.997,28.36,0,No defect
+Heat Treatment,606.34,678.53,0.471,8.73,0,No defect
+Polishing,3767.35,40.01,1.881,42.74,0,No defect
+Turning,2112.98,76.43,1.777,56.52,1,Burn marks
+Grinding,2163.44,126.84,3.35,57.0,0,No defect
+Heat Treatment,838.08,681.71,0.196,1.63,0,No defect
+Polishing,1980.31,43.51,1.702,41.79,0,No defect
+Turning,2527.06,67.64,3.251,47.01,1,Scratch
+Grinding,3222.65,80.77,1.029,73.33,0,No defect
+Heat Treatment,1369.94,742.89,0.307,5.24,0,No defect
+Polishing,2580.81,70.15,0.682,29.18,0,No defect
+Turning,3306.31,68.78,1.366,29.76,0,No defect
+Grinding,2575.44,198.28,1.859,46.68,0,No defect
+Heat Treatment,1301.68,767.38,0.211,9.96,1,Surface crack
+Polishing,2606.94,88.58,2.857,15.99,0,No defect
+Turning,1398.1,105.15,1.265,26.61,0,No defect
+Grinding,3345.5,113.33,0.395,57.97,0,No defect
+Heat Treatment,883.22,704.08,0.221,0.48,0,No defect
+Polishing,3400.58,75.28,1.124,50.99,0,No defect
+Turning,3099.64,90.52,3.181,49.93,0,No defect
+Grinding,4099.07,135.76,3.367,37.13,0,No defect
+Heat Treatment,1071.61,696.21,0.03,6.04,0,No defect
+Polishing,2703.82,53.61,2.033,18.6,0,No defect
+Turning,1575.74,54.76,0.969,39.34,1,Pitting
+Grinding,3851.53,193.34,4.871,39.88,0,No defect
+Heat Treatment,974.43,651.83,0.013,5.53,0,No defect
+Polishing,3787.54,52.11,0.849,20.11,0,No defect
+Turning,2988.97,105.79,3.631,46.24,0,No defect
+Grinding,2592.94,142.49,2.553,49.84,0,No defect
+Heat Treatment,1484.03,849.12,0.378,6.81,1,Pitting
+Polishing,3775.86,81.06,2.852,21.42,0,No defect
+Turning,2475.88,46.14,0.216,53.52,0,No defect
+Grinding,2785.89,128.55,2.343,26.32,0,No defect
+Heat Treatment,677.08,674.61,0.478,5.99,0,No defect
+Polishing,2225.34,63.59,0.787,19.36,1,Pitting
+Turning,1677.9,87.02,0.627,36.6,0,No defect
+Grinding,2848.92,147.88,3.596,71.41,0,No defect
+Heat Treatment,1187.3,890.4,0.365,4.9,0,No defect
+Polishing,3201.27,76.74,0.148,23.76,0,No defect
+Turning,1827.1,98.52,1.614,46.09,1,Diameter out of tolerance
+Grinding,1943.08,156.89,0.856,47.87,0,No defect
+Heat Treatment,902.74,779.9,0.498,1.35,0,No defect
+Polishing,2410.8,47.98,0.56,57.72,0,No defect
+Turning,3286.2,119.32,0.992,37.77,0,No defect
+Grinding,2961.13,118.57,2.032,57.66,0,No defect
+Heat Treatment,661.46,767.93,0.277,5.7,0,No defect
+Polishing,3207.22,41.51,1.129,50.11,0,No defect
+Turning,1800.67,95.6,2.356,59.81,0,No defect
+Grinding,3264.26,128.34,0.819,39.37,0,No defect
+Heat Treatment,1099.3,778.43,0.144,0.06,0,No defect
+Polishing,2156.94,84.08,0.169,41.32,0,No defect
+Turning,1601.14,77.73,0.547,51.28,0,No defect
+Grinding,2777.68,132.99,4.942,35.8,1,Misalignment
+Heat Treatment,621.7,797.02,0.158,6.27,0,No defect
+Polishing,2906.79,57.74,0.842,29.73,1,Misalignment
+Turning,3018.59,70.78,1.857,49.7,0,No defect
+Grinding,1961.7,176.42,1.058,64.77,0,No defect
+Heat Treatment,1214.9,794.74,0.007,3.6,0,No defect
+Polishing,2391.14,91.81,0.996,28.21,0,No defect
+Turning,1965.4,84.59,2.887,53.13,0,No defect
+Grinding,3926.19,174.25,0.202,65.48,0,No defect
+Heat Treatment,632.93,809.62,0.16,0.57,1,Scratch
+Polishing,2007.5,48.29,2.591,37.5,0,No defect
+Turning,1749.85,100.64,3.088,35.63,0,No defect
+Grinding,2303.26,196.72,3.586,76.4,0,No defect
+Heat Treatment,1281.89,841.46,0.346,9.66,0,No defect
+Polishing,1800.65,80.3,2.215,40.88,0,No defect
+Turning,2360.25,64.98,1.824,52.26,0,No defect
+Grinding,2357.34,116.75,1.553,35.92,0,No defect
+Heat Treatment,1409.25,742.56,0.376,8.97,0,No defect
+Polishing,1920.47,97.38,1.192,30.27,1,Pitting
+Turning,1815.06,104.99,0.513,50.0,0,No defect
+Grinding,3110.22,189.67,4.805,68.18,0,No defect
+Heat Treatment,1411.82,674.38,0.427,3.28,1,Diameter out of tolerance
+Polishing,2985.17,70.63,0.448,29.04,0,No defect
+Turning,3181.26,50.98,3.819,36.44,0,No defect
+Grinding,3604.38,173.67,5.207,42.21,0,No defect
+Heat Treatment,631.69,826.26,0.371,6.78,0,No defect
+Polishing,3508.0,50.13,0.256,47.29,0,No defect
+Turning,3152.93,70.67,0.839,61.82,0,No defect
+Grinding,2254.07,160.85,2.86,58.24,0,No defect
+Heat Treatment,1328.71,857.39,0.355,1.05,0,No defect
+Polishing,3043.33,81.82,1.153,54.57,0,No defect
+Turning,1458.96,72.62,3.568,22.36,0,No defect
+Grinding,3429.99,148.39,1.561,38.68,0,No defect
+Heat Treatment,798.27,843.88,0.197,1.39,1,Burn marks
+Polishing,2009.49,43.37,0.841,38.74,1,Surface crack
+Turning,2213.53,110.39,2.121,45.39,1,Scratch
+Grinding,2399.93,70.27,3.681,57.75,0,No defect
+Heat Treatment,922.19,846.27,0.098,8.2,0,No defect
+Polishing,2463.63,67.48,0.844,48.85,0,No defect
+Turning,1937.97,87.68,3.984,41.76,0,No defect
+Grinding,2628.04,67.66,1.203,48.03,0,No defect
+Heat Treatment,500.23,878.75,0.422,7.42,1,Diameter out of tolerance
+Polishing,3185.58,92.57,2.196,25.43,0,No defect
+Turning,1907.72,59.37,0.477,57.2,0,No defect
+Grinding,2362.8,164.91,5.056,30.94,0,No defect
+Heat Treatment,1250.26,718.63,0.312,0.81,0,No defect
+Polishing,3199.91,81.19,2.464,54.49,0,No defect
+Turning,2744.65,42.54,2.233,21.88,0,No defect
+Grinding,2569.74,138.74,1.609,68.04,0,No defect
+Heat Treatment,898.64,865.73,0.134,5.35,0,No defect
+Polishing,2249.53,97.24,0.453,15.82,0,No defect
+Turning,1357.89,119.35,3.815,26.85,0,No defect
+Grinding,2243.81,119.94,0.432,37.32,0,No defect
+Heat Treatment,938.65,894.37,0.404,7.37,0,No defect
+Polishing,3431.99,60.36,2.156,59.72,0,No defect
+Turning,2750.24,107.55,3.68,55.9,0,No defect
+Grinding,2583.08,62.91,4.209,27.35,0,No defect
+Heat Treatment,618.66,692.97,0.238,7.38,1,Scratch
+Polishing,3464.07,40.79,1.584,49.62,0,No defect
+Turning,3291.16,105.57,3.575,29.96,0,No defect
+Grinding,2493.52,112.79,2.224,54.95,1,Scratch
+Heat Treatment,1200.94,698.57,0.224,8.3,0,No defect
+Polishing,2445.77,79.8,0.443,33.07,0,No defect
+Turning,1707.17,54.88,3.813,30.49,0,No defect
+Grinding,4127.08,162.86,3.878,71.91,1,Rough surface
+Heat Treatment,641.2,840.88,0.054,9.81,0,No defect
+Polishing,3283.04,60.56,1.92,23.64,1,Burn marks
+Turning,2421.55,99.66,3.339,54.83,0,No defect
+Grinding,3768.78,138.66,3.726,75.95,0,No defect
+Heat Treatment,1324.81,822.2,0.276,2.42,0,No defect
+Polishing,3725.81,79.47,1.737,56.98,0,No defect
+Turning,2409.99,100.74,2.908,29.66,0,No defect
+Grinding,2934.04,112.95,2.893,47.72,0,No defect
+Heat Treatment,912.37,668.07,0.288,8.54,0,No defect
+Polishing,2328.91,45.22,0.686,39.55,0,No defect
+Turning,2451.14,58.53,3.426,39.86,0,No defect
+Grinding,3749.58,108.0,0.702,56.37,0,No defect
+Heat Treatment,1214.7,710.05,0.222,2.82,1,Burn marks
+Polishing,1949.55,49.97,2.758,29.75,0,No defect
+Turning,2947.59,67.11,3.818,56.9,0,No defect
+Grinding,3914.15,66.94,1.488,50.58,0,No defect
+Heat Treatment,1243.91,879.8,0.212,3.42,0,No defect
+Polishing,2523.16,69.34,1.12,55.93,0,No defect
+Turning,2953.0,104.94,1.499,41.68,0,No defect
+Grinding,2671.81,171.15,5.181,59.28,0,No defect
+Heat Treatment,1305.1,861.26,0.198,0.51,0,No defect
+Polishing,3049.64,67.02,2.272,31.06,0,No defect
+Turning,1628.77,99.95,2.274,30.2,0,No defect
+Grinding,3596.66,127.56,1.267,78.2,0,No defect
+Heat Treatment,1457.13,756.78,0.238,8.98,0,No defect
+Polishing,3126.74,55.13,1.396,20.56,0,No defect
+Turning,1202.17,43.14,3.914,32.12,0,No defect
+Grinding,3813.84,137.09,0.927,65.05,0,No defect
+Heat Treatment,1231.25,842.44,0.488,5.74,0,No defect
+Polishing,2991.47,44.11,2.702,20.37,0,No defect
+Turning,3076.21,87.78,1.696,43.67,0,No defect
+Grinding,2616.01,181.75,0.576,67.72,0,No defect
+Heat Treatment,681.82,757.59,0.083,7.07,0,No defect
+Polishing,2961.24,51.79,0.714,16.87,0,No defect
+Turning,2487.41,108.63,2.734,41.77,0,No defect
+Grinding,3526.19,190.22,2.949,39.24,1,Surface crack
+Heat Treatment,601.38,847.97,0.406,4.82,1,Surface crack
+Polishing,1882.39,62.78,1.89,58.64,0,No defect
+Turning,3321.99,100.98,2.449,29.6,0,No defect
+Grinding,3296.11,144.35,2.745,54.08,0,No defect
+Heat Treatment,1019.31,699.39,0.403,1.86,1,Misalignment
+Polishing,2665.38,91.36,2.275,51.23,1,Diameter out of tolerance
+Turning,3345.6,113.81,2.109,36.39,0,No defect
+Grinding,1888.11,126.47,1.916,75.63,1,Burn marks
+Heat Treatment,1123.52,665.78,0.162,6.73,0,No defect
+Polishing,1913.08,56.88,1.427,36.39,0,No defect
+Turning,2925.35,76.55,3.414,25.71,0,No defect
+Grinding,3787.14,112.92,5.398,50.64,0,No defect
+Heat Treatment,902.31,756.24,0.191,7.19,0,No defect
+Polishing,3670.69,55.05,0.392,32.7,0,No defect

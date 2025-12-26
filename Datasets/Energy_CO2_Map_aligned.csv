@@ -1,0 +1,61 @@
+machine_id,machine_type,stage_name,rated_power_kW,idle_power_kW,grid_CO2_factor_kg_per_kWh,energy_price_INR_per_kWh
+M0001,CNC Lathe (Turning),Turning,18.98,4.745,0.855,8.92
+M0002,Grinding Machine,Grinding,19.64,3.078,0.784,9.51
+M0003,Heat Furnace,Heat Treatment,40.12,7.287,0.865,8.2
+M0004,Polishing Machine,Polishing,13.07,2.619,0.823,9.52
+M0005,Inspection Machine,Final Inspection,3.46,0.486,0.85,8.69
+M0006,Conveyor,Material Handling,2.76,0.497,0.882,10.0
+M0007,Packaging Machine,Packaging,6.49,1.168,0.793,10.3
+M0008,CNC Lathe (Turning),Turning,23.42,2.342,0.787,10.68
+M0009,Grinding Machine,Grinding,12.66,2.923,0.837,8.78
+M0010,Heat Furnace,Heat Treatment,53.08,11.148,0.779,7.59
+M0011,Polishing Machine,Polishing,12.36,1.838,0.791,7.26
+M0012,Inspection Machine,Final Inspection,7.36,1.262,0.815,8.65
+M0013,Conveyor,Material Handling,4.55,0.934,0.826,7.53
+M0014,Packaging Machine,Packaging,7.95,1.327,0.77,7.3
+M0015,CNC Lathe (Turning),Turning,17.63,2.959,0.805,8.59
+M0016,Grinding Machine,Grinding,11.48,1.232,0.843,7.96
+M0017,Heat Furnace,Heat Treatment,31.53,6.55,0.874,9.63
+M0018,Polishing Machine,Polishing,8.05,1.499,0.742,10.88
+M0019,Inspection Machine,Final Inspection,4.55,0.881,0.872,8.72
+M0020,Conveyor,Material Handling,2.45,0.254,0.855,9.26
+M0021,Packaging Machine,Packaging,4.3,1.075,0.777,7.37
+M0022,CNC Lathe (Turning),Turning,12.17,2.285,0.761,9.13
+M0023,Grinding Machine,Grinding,16.74,2.689,0.837,8.25
+M0024,Heat Furnace,Heat Treatment,36.23,9.058,0.803,7.85
+M0025,Polishing Machine,Polishing,8.04,1.429,0.825,7.09
+M0026,Inspection Machine,Final Inspection,5.39,0.579,0.854,10.55
+M0027,Conveyor,Material Handling,3.22,0.514,0.805,7.34
+M0028,Packaging Machine,Packaging,6.71,0.671,0.826,7.74
+M0029,CNC Lathe (Turning),Turning,11.26,2.618,0.839,8.96
+M0030,Grinding Machine,Grinding,8.06,1.283,0.855,9.24
+M0031,Heat Furnace,Heat Treatment,33.3,4.758,0.89,9.25
+M0032,Polishing Machine,Polishing,6.84,1.598,0.888,9.06
+M0033,Inspection Machine,Final Inspection,7.42,0.742,0.83,8.06
+M0034,Conveyor,Material Handling,2.12,0.438,0.811,9.72
+M0035,Packaging Machine,Packaging,6.96,0.696,0.915,9.15
+M0036,CNC Lathe (Turning),Turning,14.42,2.118,0.846,7.5
+M0037,Grinding Machine,Grinding,16.35,1.959,0.837,10.56
+M0038,Heat Furnace,Heat Treatment,55.71,13.928,0.776,8.62
+M0039,Polishing Machine,Polishing,13.29,3.322,0.851,9.91
+M0040,Inspection Machine,Final Inspection,7.91,1.294,0.789,7.5
+M0041,Conveyor,Material Handling,1.14,0.253,0.802,7.77
+M0042,Packaging Machine,Packaging,10.58,1.809,0.767,8.39
+M0043,CNC Lathe (Turning),Turning,11.28,2.351,0.799,8.27
+M0044,Grinding Machine,Grinding,14.2,2.021,0.822,9.97
+M0045,Heat Furnace,Heat Treatment,58.69,5.869,0.76,7.34
+M0046,Polishing Machine,Polishing,10.94,1.094,0.784,9.13
+M0047,Inspection Machine,Final Inspection,7.28,1.45,0.817,7.95
+M0048,Conveyor,Material Handling,1.18,0.295,0.77,9.48
+M0049,Packaging Machine,Packaging,7.79,1.507,0.77,9.17
+M0050,CNC Lathe (Turning),Turning,15.62,2.402,0.787,8.41
+M0051,Grinding Machine,Grinding,15.71,3.928,0.764,11.19
+M0052,Heat Furnace,Heat Treatment,41.04,7.874,0.844,8.92
+M0053,Polishing Machine,Polishing,6.62,1.225,0.78,10.06
+M0054,Inspection Machine,Final Inspection,8.91,1.716,0.851,7.64
+M0055,Conveyor,Material Handling,4.51,0.782,0.857,8.84
+M0056,Packaging Machine,Packaging,11.92,1.961,0.772,9.05
+M0057,CNC Lathe (Turning),Turning,16.43,1.779,0.822,9.1
+M0058,Grinding Machine,Grinding,11.84,2.428,0.801,8.62
+M0059,Heat Furnace,Heat Treatment,58.27,10.212,0.775,8.14
+M0060,Polishing Machine,Polishing,12.77,3.06,0.807,6.5
